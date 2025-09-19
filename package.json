@@ -1,0 +1,15 @@
+{
+  "name": "prova-19-09-2025",
+  "version": "1.0.0",
+  "description": "Exercicio 1 da Prova de PWBE",
+  "main": "Exercicio_1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Caroline Vitória",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

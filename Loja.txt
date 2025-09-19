@@ -1,0 +1,40 @@
+Loja de Roupas
+
+Sistema precisa ter:
+- Cadastro de Clientes;
+- Produtos vendidos;
+- Registro de Pedidos feitos;
+
+Sistema sobre clientes:
+- Nome Completo;
+- E-mail;
+- CPF --> *Emissão de Notas;
+- Telefone;
+- Endereço;
+
+*Obrigatório o cadastro  com CPF!!
+
+Sistema gostaria que tivesse:
+- Busca por cliente por meio do CPF (Consulta de dados pessoais, como endereço de entrega e o telefone);
+- Lista de todos os produtos Vendidos;
+
+Sistema sobre Produtos:
+- Nomes --> Blusa de Algodão básica, Boné Esportivo e Mochila escolar;
+- Descrição (Pequena);
+- Preço;
+- Quantidade (Estoque);
+
+Sistema seria Útil:
+- Correção de preço ou quantidade (manualmente);
+- Código de produto;
+- Excluir um produto do Sistema;
+
+Sistema Quer:
+- Sempre que o Cliente fizer uma compra um registro de pedido deve ser criado(Quem comprou, qual produto, quantidade, data);
+- Cada pedido 1 item;
+- Status do Pedido ("pendente" quando iniciado, alteração manual para "enviado" ou "cancelado");
+- Poder consultar um pedido especifico pelo código;
+
+Sistema NÃO deve aceitar:
+- Pedidos com quantidade igual a "zero" ou "negativo";
+
